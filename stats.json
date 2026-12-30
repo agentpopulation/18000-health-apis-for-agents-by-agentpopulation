@@ -1,0 +1,48 @@
+{
+ "repo": "18000-health-apis-for-agents-by-agentpopulation",
+ "title": "Health API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 18907,
+ "unique_urls": 18907,
+ "services": 2238,
+ "formats": {
+  "json": 16870,
+  "xml": 1006,
+  "csv": 728,
+  "geojson": 303
+ },
+ "categories": {
+  "Government & Open Data": 8315,
+  "Navigation & Geo/Maps": 6398,
+  "Statistics & Economy": 1205,
+  "Health": 1160,
+  "Hydrology & Oceans": 604,
+  "Environment": 483,
+  "Transport & Mobility": 354,
+  "Hazards": 107,
+  "Energy": 88,
+  "Maritime": 59,
+  "Weather & Climate": 57,
+  "Science": 51,
+  "Finance": 25,
+  "Aviation": 1
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `health, disease, vaccine, vaccination, medical`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Health_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 18907
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
